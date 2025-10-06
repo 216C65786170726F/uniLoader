@@ -122,6 +122,13 @@ config QUALCOMM
 		help
 		  Say Y if your device uses Mediatek MT6785 SoC
 
+	config MT6789
+		bool "Support for Mediatek MT6789"
+		default n
+		select MEDIATEK
+		help
+		  Say Y if your device uses Mediatek MT6789 SoC
+
 	config MT6877
 		bool "Support for Mediatek MT6877"
 		select MEDIATEK

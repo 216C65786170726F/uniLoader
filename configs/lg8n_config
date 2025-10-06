@@ -1,0 +1,70 @@
+#
+# Automatically generated make config: don't edit
+# uniLoader Configuration
+#
+
+#
+# Architecture
+#
+# CONFIG_POSITION_INDEPENDENT is not set
+# CONFIG_LINUX_KRNL_HEADER_IMG is not set
+
+#
+# Building options
+#
+CONFIG_CROSS_COMPILE=""
+CONFIG_LOGLEVEL=7
+CONFIG_COMPRESS_GZIP=y
+# CONFIG_COMPRESS_LZ4 is not set
+CONFIG_EMBED_LINUX=y
+CONFIG_KERNEL_PATH="blob/Image"
+CONFIG_DT_PATH="blob/dtb"
+CONFIG_RAMDISK_PATH="blob/ramdisk"
+
+#
+# Libraries
+#
+CONFIG_SIMPLE_FB=y
+# CONFIG_UART_DEBUG is not set
+# CONFIG_APPLE_SILICON is not set
+# CONFIG_EXYNOS is not set
+# CONFIG_FREESCALE is not set
+CONFIG_MEDIATEK=y
+# CONFIG_QEMU is not set
+# CONFIG_QUALCOMM is not set
+# CONFIG_APPLE_T7000 is not set
+# CONFIG_APPLE_T8010 is not set
+# CONFIG_EXYNOS_1280 is not set
+# CONFIG_EXYNOS_2200 is not set
+# CONFIG_EXYNOS_3830 is not set
+# CONFIG_EXYNOS_7420 is not set
+# CONFIG_EXYNOS_7570 is not set
+# CONFIG_EXYNOS_7580 is not set
+# CONFIG_EXYNOS_7885 is not set
+# CONFIG_EXYNOS_8890 is not set
+# CONFIG_EXYNOS_8895 is not set
+# CONFIG_EXYNOS_9610 is not set
+# CONFIG_EXYNOS_9810 is not set
+# CONFIG_EXYNOS_990 is not set
+# CONFIG_MT6735 is not set
+# CONFIG_MT6785 is not set
+CONFIG_MT6789=y
+# CONFIG_MT6877 is not set
+# CONFIG_MT6878 is not set
+# CONFIG_QC32_8916 is not set
+# CONFIG_SM8450 is not set
+# CONFIG_QEMU_SOC_VIRT is not set
+# CONFIG_MSM8998 is not set
+# CONFIG_FREESCALE_IMX6SL is not set
+
+#
+# Device Support
+#
+CONFIG_TECNO_LG8N=y
+
+#
+# Device Specific Addresses
+#
+CONFIG_TEXT_BASE=0x0
+CONFIG_PAYLOAD_ENTRY=0x50000000
+CONFIG_RAMDISK_ENTRY=0x51100000

@@ -179,6 +179,13 @@ menu "Device Support"
 		help
 		  Say Y if you want to include support for Samsung Galaxy S20 FE
 
+	config TECNO_LG8N
+		bool "Support for Tecno Pova 4 Pro"
+		default n
+		depends on MT6789
+		help
+		  Say Y if you want to include support for Tecno Pova 4 Pro
+	
 	config VOLLA_ALGIZ
 		bool "Support for Volla Phone Quintus"
 		default n
@@ -205,12 +212,14 @@ menu "Device Specific Addresses"
 		default 0x50000000 if NOTHING_TETRIS
 		default 0x050000000 if SAMSUNG_J4LTE
 		default 0x090000000 if SAMSUNG_J5LTE
+		default 0x50000000 if TECNO_LG8N
 		default 0x60000000 if VOLLA_ALGIZ
 		default 0x50000000 if XIAOMI_BEGONIA
 
 	config RAMDISK_ENTRY
 		hex "Ramdisk Entry Address"
 		default 0x40000000 if NOTHING_TETRIS
+		default 0x51100000 if TECNO_LG8N
 		default 0x51100000 if VOLLA_ALGIZ
 		default 0x48000000 if XIAOMI_BEGONIA
 endmenu
